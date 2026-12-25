@@ -1,32 +1,57 @@
-# React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# LyricFlow
+### A Simple Lyric Video Creator
 
-Currently, two official plugins are available:
+**Your Lyrics. Your Visuals. Your Flow.**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+LyricFlow is a creative tool for making personalised lyric videos with custom text designs, backgrounds and colours.
 
-## React Compiler
+It lets you bring your own song, display its lyrics in a custom visual layout and create content that can be screen-recorded and shared on platforms like Instagram Reels and YouTube Shorts.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the Oxlint configuration
+- **Custom Lyrics:** Add and display song lyrics in your video.
+- **Text Customisation:** Personalise the appearance and design of your lyrics.
+- **Background Images:** Upload your own JPG images to use as backgrounds.
+- **Background Colours:** Choose custom background colours for your designs.
+- **Visual Customisation:** Experiment with different combinations of text and backgrounds.
+- **Screen Recording:** Preview your lyric designs and record them for short-form video content.
+- **Social Media Ready:** Designed for Instagram Reels, YouTube Shorts and similar platforms.
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+## Song & Lyrics
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+Currently, users need to bring their own song and provide the lyrics for creating lyric videos.
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Automatic lyric fetching is planned and currently under development. Once implemented, LyricFlow will be able to retrieve lyrics automatically, reducing the need to add them manually.
+
+## How It Works
+
+1. Bring your own song.
+2. Add the corresponding lyrics.
+3. Choose a background image or colour.
+4. Customise the lyric text and visual design.
+5. Preview the composition.
+6. Screen-record the result and use it in your content.
+
+## Made For
+
+- Instagram Reels
+- YouTube Shorts
+- TikTok
+- Lyric-based music edits
+- Personal music content
+- Short-form visual content
+
+## Development Status
+
+LyricFlow is currently under development.
+
+The current version requires users to provide their own songs and lyrics. Automatic lyric fetching and additional features are still being worked on.
+
+The application and its customisation options may change as development continues.
+
+---
+
+**LyricFlow**
+
+*Give Your Lyrics a Visual Flow.*
